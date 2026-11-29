@@ -1,6 +1,23 @@
 [
   {
     "cardId": "sbi-credit-cards",
+    "cardName": "SBI Credit Cards",
+    "bank": "SBI Card",
+    "date": "Dec 01, 2026",
+    "announcedDate": "Oct 30, 2026",
+    "deadline": "Dec 01, 2026",
+    "type": "devaluation",
+    "title": "Extra fee on fuel and transport spends",
+    "summary": "SBI Card will impose an additional fee on fuel and transport-related transactions that exceed specified spending limits, effective December 1, 2026.",
+    "oldValue": "No extra fee on these specific categories",
+    "newValue": "Additional fee applied to fuel and transport spends above limits",
+    "officialRef": "Outlook Money",
+    "severity": "high",
+    "syncedAt": "2026-11-29T05:19:45.054Z",
+    "source": "Google News + Gemini AI"
+  },
+  {
+    "cardId": "sbi-credit-cards",
     "bank": "SBI Card",
     "cardName": "SBI Credit Cards",
     "date": "Dec 01, 2026",
