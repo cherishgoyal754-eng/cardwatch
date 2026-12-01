@@ -1,5 +1,22 @@
 [
   {
+    "cardId": "amex-membership-rewards",
+    "cardName": "American Express Membership Rewards Cards",
+    "bank": "American Express",
+    "date": "Nov 10, 2026",
+    "announcedDate": "Nov 09, 2026",
+    "deadline": "Nov 09, 2026",
+    "type": "devaluation",
+    "title": "Retroactive Membership Rewards points clawback",
+    "summary": "American Express has initiated a retroactive clawback of Membership Rewards points from cardholders, leading to significant point balance reductions for affected users.",
+    "oldValue": "Previous point balances",
+    "newValue": "Reduced point balances due to retroactive clawback",
+    "officialRef": "Livemint / NDTV Profit",
+    "severity": "critical",
+    "syncedAt": "2026-12-01T13:58:37.200Z",
+    "source": "Google News + Gemini AI"
+  },
+  {
     "cardId": "sbi-credit-cards",
     "cardName": "SBI Credit Cards",
     "bank": "SBI Card",
