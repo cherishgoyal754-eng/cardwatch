@@ -1,5 +1,22 @@
 [
   {
+    "cardId": "axis-magnus-burgundy",
+    "cardName": "Axis Magnus for Burgundy",
+    "bank": "Axis Bank",
+    "date": "Dec 01, 2026",
+    "announcedDate": "Dec 01, 2026",
+    "deadline": "Jan 01, 2027",
+    "type": "devaluation",
+    "title": "Axis Magnus for Burgundy Reward and Fee Restructuring",
+    "summary": "Axis Bank has announced a significant devaluation for the Magnus for Burgundy card, including reduced reward rates and restricted miles transfer capabilities. Additionally, the annual fee is set to increase to INR 40,000 by 2027.",
+    "oldValue": "Existing reward structure and lower annual fee",
+    "newValue": "Reduced rewards, restricted miles transfers, and INR 40,000 annual fee effective 2027",
+    "officialRef": "Live From A Lounge",
+    "severity": "critical",
+    "syncedAt": "2026-12-02T19:52:46.708Z",
+    "source": "Google News + Gemini AI"
+  },
+  {
     "cardId": "amex-membership-rewards",
     "cardName": "American Express Membership Rewards Cards",
     "bank": "American Express",
