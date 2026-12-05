@@ -1,5 +1,22 @@
 [
   {
+    "cardId": "hdfc-bizblack-metal",
+    "bank": "HDFC Bank",
+    "cardName": "HDFC BizBlack Metal Credit Card",
+    "date": "Dec 21, 2026",
+    "announcedDate": "Nov 18, 2026",
+    "deadline": "Dec 21, 2026",
+    "type": "devaluation",
+    "title": "HDFC BizBlack Metal Tax Payment Reward Reduction",
+    "summary": "HDFC Bank is reducing the reward points earned on tax payments for the BizBlack Metal credit card by 40%. The bank is also tightening the rules for 5X reward point accruals.",
+    "oldValue": "Previous reward point accrual rate on tax payments",
+    "newValue": "40% reduction in reward points for tax payments",
+    "officialRef": "Livemint / Moneycontrol",
+    "severity": "high",
+    "syncedAt": "2026-12-05T05:49:32.610Z",
+    "source": "Google News + Gemini AI"
+  },
+  {
     "cardId": "axis-magnus-burgundy",
     "cardName": "Axis Magnus for Burgundy",
     "bank": "Axis Bank",
