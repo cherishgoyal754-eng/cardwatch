@@ -158,17 +158,6 @@ export const AdminProjectOverviewTab: React.FC<AdminProjectOverviewTabProps> = (
 
           <div className="divide-y divide-slate-100 text-xs">
             <div className="py-2.5 flex items-center justify-between gap-2">
-              <span className="text-slate-500 font-medium">Primary Custom Domain</span>
-              <a
-                href="https://bstack.in"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-mono font-bold text-emerald-700 hover:underline flex items-center gap-1"
-              >
-                bstack.in <ExternalLink className="w-3 h-3" />
-              </a>
-            </div>
-            <div className="py-2.5 flex items-center justify-between gap-2">
               <span className="text-slate-500 font-medium">Vercel Production</span>
               <a
                 href="https://credit-blue.vercel.app"
