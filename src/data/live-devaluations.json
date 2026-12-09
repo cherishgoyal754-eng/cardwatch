@@ -1,5 +1,22 @@
 [
   {
+    "cardId": "general-banking",
+    "cardName": "ICICI Bank Credit Cards",
+    "bank": "ICICI Bank",
+    "date": "Nov 12, 2026",
+    "announcedDate": "Nov 12, 2026",
+    "deadline": "Dec 01, 2026",
+    "type": "devaluation",
+    "title": "ICICI Bank Credit Card Fee and Benefit Revisions",
+    "summary": "ICICI Bank has implemented changes to its credit card portfolio, including higher card replacement fees and the removal of certain insurance and movie benefits.",
+    "oldValue": "Previous fee structure and complimentary benefits",
+    "newValue": "Increased replacement fees and removal of specific perks",
+    "officialRef": "The Economic Times",
+    "severity": "high",
+    "syncedAt": "2026-12-09T09:18:54.627Z",
+    "source": "Google News + Gemini AI"
+  },
+  {
     "cardId": "hdfc-bizblack-metal",
     "bank": "HDFC Bank",
     "cardName": "HDFC BizBlack Metal Credit Card",
